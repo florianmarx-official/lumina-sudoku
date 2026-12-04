@@ -1,0 +1,15 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "hosting": {
+    "public": "play/hosting",
+    "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
+    "rewrites": [
+      { "source": "/alpine-rush", "destination": "/alpine-rush.html" },
+      { "source": "/alpine-rush-terms", "destination": "/alpine-rush-terms.html" },
+      { "source": "/hopster", "destination": "/hopster.html" },
+      { "source": "**", "destination": "/index.html" }
+    ]
+  }
+}

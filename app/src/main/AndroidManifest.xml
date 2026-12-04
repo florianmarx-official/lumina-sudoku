@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <!-- App uses no ads / no advertising ID — strip if a dependency merges it in -->
+    <uses-permission
+        android:name="com.google.android.gms.permission.AD_ID"
+        tools:node="remove" />
+
+    <application
+        android:name=".LuminaApp"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@android:style/Theme.DeviceDefault.NoActionBar"
+        android:enableOnBackInvokedCallback="true">
+
+        <!-- Explicitly disable Google advertising ID collection (Firebase etc.) -->
+        <meta-data
+            android:name="google_analytics_adid_collection_enabled"
+            android:value="false" />
+        <meta-data
+            android:name="google_analytics_default_allow_ad_personalization_signals"
+            android:value="false" />
+
+        <!--
+          Google Play Games Services project ID.
+          Must stay a string (unicode form avoids integer parse of numeric IDs).
+        -->
+        <meta-data
+            android:name="com.google.android.gms.games.APP_ID"
+            android:value="\u003938352188782" />
+
+        <!-- Play Games Sidekick: Griff oben rechts, weg vom Brett und vom Ziffernblock. -->
+        <meta-data
+            android:name="com.google.android.finsky.deku.OVERLAY_CONFIG"
+            android:resource="@xml/sidekick_config" />
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:theme="@style/Theme.LuminaSudoku"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

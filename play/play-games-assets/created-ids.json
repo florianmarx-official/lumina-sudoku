@@ -1,0 +1,21 @@
+{
+  "leaderboards": {
+    "lb_easy": "CgkI7rqY0acbEAIQAg",
+    "lb_medium": "CgkI7rqY0acbEAIQAw",
+    "lb_hard": "CgkI7rqY0acbEAIQBA",
+    "lb_daily": "CgkI7rqY0acbEAIQBQ"
+  },
+  "achievements": {
+    "ach_first_win": "CgkI7rqY0acbEAIQBg",
+    "ach_easy": "CgkI7rqY0acbEAIQBw",
+    "ach_medium": "CgkI7rqY0acbEAIQCA",
+    "ach_hard": "CgkI7rqY0acbEAIQCQ",
+    "ach_daily": "CgkI7rqY0acbEAIQCg",
+    "ach_fast": "CgkI7rqY0acbEAIQCw",
+    "ach_no_hint": "CgkI7rqY0acbEAIQDA",
+    "ach_perfect": "CgkI7rqY0acbEAIQDQ",
+    "ach_10": "CgkI7rqY0acbEAIQDg",
+    "ach_50": "CgkI7rqY0acbEAIQDw"
+  },
+  "events": {}
+}

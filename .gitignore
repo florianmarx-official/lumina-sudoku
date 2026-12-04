@@ -1,0 +1,38 @@
+# --- Build / IDE ---
+*.iml
+.gradle/
+.kotlin/
+build/
+/captures
+.externalNativeBuild
+.cxx
+.idea/
+local.properties
+.DS_Store
+hs_err_pid*.log
+replay_pid*.log
+*.aab
+*.apk
+*.hprof
+
+# --- Signing (never commit) ---
+keystore/
+*.jks
+*.keystore
+keystore.properties
+
+# --- Secrets / credentials (never commit) ---
+**/play-service-account.json
+**/google-services.json
+**/google-services-*.json
+play/pgs-explore.js
+play/pgs-fix.js
+play/pgs-fix2.js
+*.pem
+*.p12
+.env
+
+# --- Node / Firebase tooling ---
+**/node_modules/
+.firebase/
+firebase-debug.log

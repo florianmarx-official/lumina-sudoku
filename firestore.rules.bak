@@ -1,0 +1,49 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /leaderboard/{difficulty}/scores/{playerId} {
+      function isTime(v) {
+        // Android Long = int; some clients send float for whole numbers
+        return (v is int || v is float)
+          && v > 0
+          && v < 86400000;
+      }
+
+      function validScore() {
+        return request.resource.data.keys().hasAll(['displayName', 'bestTimeMs', 'updatedAt', 'difficulty'])
+          && isTime(request.resource.data.bestTimeMs)
+          && request.resource.data.displayName is string
+          && request.resource.data.displayName.size() > 0
+          && request.resource.data.displayName.size() <= 24
+          && request.resource.data.difficulty is string
+          && difficulty in ['EASY', 'MEDIUM', 'HARD']
+          && request.resource.data.difficulty == difficulty;
+      }
+
+      function validPlayerId() {
+        // Device UUID (32 hex) or Firebase Auth UID (typically 28 alnum)
+        return playerId.matches('^[0-9a-zA-Z_-]{20,40}$');
+      }
+
+      function betterOrNew() {
+        return !resource.exists
+          || request.resource.data.bestTimeMs <= resource.data.bestTimeMs;
+      }
+
+      // Public leaderboard reads
+      allow read: if true;
+
+      // Signed-in users: only own document
+      allow create, update: if request.auth != null
+        && request.auth.uid == playerId
+        && validScore()
+        && betterOrNew();
+
+      // Offline / no Auth: stable device player id
+      allow create, update: if request.auth == null
+        && validPlayerId()
+        && validScore()
+        && betterOrNew();
+    }
+  }
+}

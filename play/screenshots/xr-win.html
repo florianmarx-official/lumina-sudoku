@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8"/>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 3840px; height: 2400px; overflow: hidden;
+    font-family: "Segoe UI", system-ui, sans-serif; color: #E2E8F0;
+    background:
+      radial-gradient(ellipse 50% 40% at 50% 40%, rgba(52,211,153,.15), transparent 55%),
+      radial-gradient(ellipse 60% 50% at 50% 50%, rgba(99,102,241,.2), transparent 60%),
+      #050810;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .panel {
+    width: 2400px; padding: 80px 100px;
+    background: rgba(17,24,39,.82); backdrop-filter: blur(24px);
+    border: 1px solid rgba(148,163,184,.28); border-radius: 48px;
+    box-shadow: 0 50px 140px rgba(0,0,0,.5);
+    display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 80px; align-items: center;
+  }
+  .tag { color: #34D399; letter-spacing: 8px; font-size: 28px; font-weight: 600; margin-bottom: 16px; }
+  h1 { font-size: 64px; color: #fff; margin-bottom: 12px; }
+  .sub { color: #6366F1; font-size: 32px; margin-bottom: 40px; }
+  .art {
+    width: 280px; height: 280px; border-radius: 40px; margin-bottom: 36px;
+    background: linear-gradient(145deg, #312E81, #0F172A); border: 2px solid #4338CA;
+    display: flex; align-items: center; justify-content: center; font-size: 110px;
+  }
+  .timebox { display: inline-block; background: rgba(15,23,42,.95); border-radius: 36px; padding: 36px 80px; }
+  .timebox .t { font-size: 96px; font-weight: 700; color: #22D3EE; }
+  .timebox .l { font-size: 22px; color: #94A3B8; margin-top: 8px; text-align: center; }
+  .ok { color: #10B981; font-size: 30px; font-weight: 600; margin-bottom: 40px; }
+  .btn {
+    width: 100%; height: 100px; border-radius: 28px; background: #6366F1; color: #fff;
+    font-size: 32px; font-weight: 700; display: flex; align-items: center; justify-content: center; margin-bottom: 18px;
+  }
+  .btn2 {
+    width: 100%; height: 90px; border-radius: 28px; border: 2px solid #334155; color: #E2E8F0;
+    font-size: 28px; display: flex; align-items: center; justify-content: center; margin-bottom: 18px;
+  }
+  .label { position: absolute; top: 100px; left: 50%; transform: translateX(-50%); color: rgba(255,255,255,.4); letter-spacing: 4px; font-size: 24px; }
+</style>
+</head>
+<body>
+  <div class="label">ANDROID XR • SIEG</div>
+  <div class="panel">
+    <div>
+      <div class="tag">PERFEKT!</div>
+      <h1>Puzzle abgeschlossen</h1>
+      <div class="sub">Schwer • 9×9</div>
+      <div class="art">🎉</div>
+      <div class="timebox"><div class="t">08:30</div><div class="l">Zeit</div></div>
+    </div>
+    <div>
+      <div class="ok">Ohne Tipps gelöst ★</div>
+      <div class="btn">Neues Puzzle →</div>
+      <div class="btn2">Nochmal versuchen</div>
+      <div class="btn2">Zum Menü</div>
+    </div>
+  </div>
+</body>
+</html>

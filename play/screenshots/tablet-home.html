@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8"/>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 1920px; height: 1200px; overflow: hidden;
+    font-family: "Segoe UI", system-ui, sans-serif;
+    background: #0B1120; color: #E2E8F0;
+    padding: 56px 72px;
+    display: grid;
+    grid-template-columns: 1.05fr 1fr;
+    gap: 48px;
+  }
+  .left { display: flex; flex-direction: column; }
+  .top { display: flex; align-items: center; gap: 24px; margin-bottom: 24px; }
+  .icon-btn {
+    width: 64px; height: 64px; border-radius: 16px; background: #1E2937;
+    display: flex; align-items: center; justify-content: center; font-size: 28px;
+  }
+  .brand h1 { font-size: 52px; font-weight: 600; letter-spacing: 8px; color: #fff; }
+  .brand p { font-size: 18px; color: #6366F1; letter-spacing: 6px; font-weight: 600; }
+  .sub { color: #94A3B8; font-size: 22px; margin-bottom: 28px; }
+  .hero {
+    flex: 1; border-radius: 32px; min-height: 280px;
+    background: linear-gradient(135deg, #1E3A8A, #312E81 55%, #0F172A);
+    border: 1px solid #334155;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .hero-grid { display: grid; grid-template-columns: repeat(4, 56px); gap: 8px; }
+  .hero-grid span {
+    width: 56px; height: 56px; border-radius: 10px; background: rgba(99,102,241,.35);
+    border: 1px solid rgba(34,211,238,.35); color: #A5B4FC;
+    display:flex; align-items:center; justify-content:center; font-weight:700; font-size:22px;
+  }
+  .daily {
+    margin-top: 28px; border-radius: 28px; padding: 28px 32px;
+    background: linear-gradient(120deg, #1E3A8A, #312E81, #4C1D95);
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .daily .tag { color: #22D3EE; font-size: 16px; letter-spacing: 2px; font-weight: 600; }
+  .daily h2 { font-size: 32px; margin: 6px 0; color: #fff; }
+  .daily .date { color: rgba(255,255,255,.7); font-size: 20px; }
+  .right .section { font-size: 26px; font-weight: 600; color: #fff; margin-bottom: 18px; }
+  .card {
+    border-radius: 28px; padding: 28px 32px; margin-bottom: 18px;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .card.easy { background: linear-gradient(120deg, #0F4C5C, #1E3A5F); }
+  .card.med { background: linear-gradient(120deg, #14532D, #052E16); }
+  .card.hard { background: linear-gradient(120deg, #4C1D95, #2E1065); }
+  .card .label { font-size: 18px; letter-spacing: 2px; font-weight: 700; margin-bottom: 8px; }
+  .easy .label { color: #22D3EE; } .med .label { color: #34D399; } .hard .label { color: #F472B6; }
+  .badge {
+    display: inline-block; margin-left: 10px; padding: 4px 12px; border-radius: 999px;
+    background: rgba(255,255,255,.12); color: #fff; font-size: 16px; font-weight: 600;
+  }
+  .card .meta { color: #fff; font-size: 26px; font-weight: 500; }
+  .card .best { margin-top: 4px; font-size: 20px; }
+  .play { font-size: 32px; opacity: .75; }
+  .stats {
+    margin-top: 12px; background: #111827; border-radius: 24px; padding: 24px;
+    display: flex; justify-content: space-around;
+  }
+  .stats div { text-align: center; }
+  .stats .v { font-size: 28px; font-weight: 700; color: #6366F1; }
+  .stats .l { font-size: 16px; color: #94A3B8; margin-top: 4px; }
+</style>
+</head>
+<body>
+  <div class="left">
+    <div class="top">
+      <div class="icon-btn">🏆</div>
+      <div class="brand"><h1>LUMINA</h1><p>SUDOKU</p></div>
+      <div class="icon-btn">📊</div>
+    </div>
+    <div class="sub">4×4 · 6×6 · 9×9  •  Unendlich viele Level • Tablet-optimiert</div>
+    <div class="hero">
+      <div class="hero-grid">
+        <span>1</span><span>2</span><span></span><span>4</span>
+        <span></span><span>3</span><span>1</span><span></span>
+        <span>2</span><span></span><span>4</span><span>3</span>
+        <span>4</span><span>1</span><span></span><span>2</span>
+      </div>
+    </div>
+    <div class="daily">
+      <div>
+        <div class="tag">HEUTE</div>
+        <h2>Tägliche Challenge</h2>
+        <div class="date">20. Juli</div>
+      </div>
+      <div style="text-align:right;font-size:28px">🔥<br/><span style="font-size:22px;font-weight:700;color:#FBBF24">3 Tage</span></div>
+    </div>
+  </div>
+  <div class="right">
+    <div class="section">Schwierigkeitsgrade</div>
+    <div class="card easy">
+      <div>
+        <div class="label">LEICHT <span class="badge">4×4</span></div>
+        <div class="meta">12 gelöst</div>
+        <div class="best" style="color:#22D3EE">Bestzeit: 00:42</div>
+      </div>
+      <div class="play" style="color:#22D3EE">▶</div>
+    </div>
+    <div class="card med">
+      <div>
+        <div class="label">MITTEL <span class="badge">6×6</span></div>
+        <div class="meta">8 gelöst</div>
+        <div class="best" style="color:#34D399">Bestzeit: 02:15</div>
+      </div>
+      <div class="play" style="color:#34D399">▶</div>
+    </div>
+    <div class="card hard">
+      <div>
+        <div class="label">SCHWER <span class="badge">9×9</span></div>
+        <div class="meta">5 gelöst</div>
+        <div class="best" style="color:#F472B6">Bestzeit: 08:30</div>
+      </div>
+      <div class="play" style="color:#F472B6">▶</div>
+    </div>
+    <div class="stats">
+      <div><div class="v">25</div><div class="l">Gelöst</div></div>
+      <div><div class="v">3🔥</div><div class="l">Streak</div></div>
+      <div><div class="v">48m</div><div class="l">Spielzeit</div></div>
+    </div>
+  </div>
+</body>
+</html>

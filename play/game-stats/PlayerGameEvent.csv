@@ -1,0 +1,21 @@
+Event Name,Property Name,Property Type
+matchFinished,pointsScored,INT64
+matchFinished,isWinner,BOOL
+matchFinished,difficultyRank,INT64
+matchFinished,rallyCount,INT64
+matchFinished,durationSeconds,INT64
+matchFinished,gameMode,STRING
+puzzleFinished,durationSeconds,INT64
+puzzleFinished,difficultyRank,INT64
+puzzleFinished,hintsUsed,INT64
+puzzleFinished,mistakes,INT64
+puzzleFinished,gridSize,INT64
+puzzleFinished,isDaily,BOOL
+progressUpdate,currentProgress,INT64
+crosswordFinished,durationSeconds,INT64
+crosswordFinished,difficultyRank,INT64
+crosswordFinished,score,INT64
+crosswordFinished,hintsUsed,INT64
+crosswordFinished,letterHints,INT64
+crosswordFinished,wordHints,INT64
+crosswordFinished,isDaily,BOOL

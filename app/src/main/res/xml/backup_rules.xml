@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Android Auto Backup (Google Account on device).
+  DataStore prefs live under files/datastore — include so local progress may restore.
+  Online highscores: Firebase (login with Google/Play Games).
+-->
+<full-backup-content>
+    <include domain="sharedpref" path="."/>
+    <include domain="file" path="datastore"/>
+    <include domain="root" path="datastore"/>
+</full-backup-content>

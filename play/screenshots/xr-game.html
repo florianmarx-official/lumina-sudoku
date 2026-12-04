@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8"/>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 3840px; height: 2400px; overflow: hidden;
+    font-family: "Segoe UI", system-ui, sans-serif; color: #E2E8F0;
+    background:
+      radial-gradient(ellipse 70% 50% at 50% 50%, rgba(67,56,202,.2), transparent 55%),
+      radial-gradient(ellipse 40% 40% at 15% 20%, rgba(34,211,238,.1), transparent 50%),
+      #050810;
+    display: flex; align-items: center; justify-content: center; gap: 60px;
+  }
+  .panel {
+    background: rgba(17,24,39,.78); backdrop-filter: blur(20px);
+    border: 1px solid rgba(148,163,184,.28); border-radius: 36px;
+    box-shadow: 0 40px 100px rgba(0,0,0,.5);
+  }
+  .game { padding: 48px 56px; }
+  .bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 28px; width: 1400px; }
+  .badge { background: rgba(30,41,55,.9); color: #F472B6; padding: 14px 32px; border-radius: 999px; font-size: 26px; font-weight: 600; }
+  .timer { color: #22D3EE; font-size: 34px; font-weight: 700; }
+  .board {
+    width: 1400px; height: 1400px; border-radius: 24px; background: rgba(30,41,55,.85);
+    border: 3px solid #475569; display: grid;
+    grid-template-columns: repeat(9, 1fr); grid-template-rows: repeat(9, 1fr);
+  }
+  .cell {
+    display: flex; align-items: center; justify-content: center;
+    font-size: 52px; font-weight: 600; border: 1px solid #334155;
+  }
+  .cell.given { color: #E2E8F0; font-weight: 700; }
+  .cell.user { color: #A5B4FC; }
+  .cell.sel { background: #4338CA; color: #fff; }
+  .cell.peer { background: rgba(30,58,138,.45); }
+  .cell:nth-child(3n) { border-right: 4px solid #64748B; }
+  .cell:nth-child(9n) { border-right: none; }
+  .cell:nth-child(n+19):nth-child(-n+27),
+  .cell:nth-child(n+46):nth-child(-n+54) { border-bottom: 4px solid #64748B; }
+  .side {
+    width: 520px; padding: 48px 36px; transform: perspective(1400px) rotateY(-10deg);
+  }
+  .side h3 { font-size: 18px; color: #94A3B8; letter-spacing: 2px; margin-bottom: 20px; }
+  .tools { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 36px; }
+  .tool { background: rgba(30,41,55,.95); border-radius: 20px; padding: 28px 12px; text-align: center; }
+  .tool .e { font-size: 36px; } .tool .l { font-size: 18px; color: #94A3B8; margin-top: 8px; }
+  .pad { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .num {
+    aspect-ratio: 1; border-radius: 50%; background: rgba(30,41,55,.95);
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+  }
+  .num .n { font-size: 36px; font-weight: 700; } .num .r { font-size: 16px; color: #6366F1; }
+  .label { position: absolute; top: 100px; left: 50%; transform: translateX(-50%); color: rgba(255,255,255,.4); letter-spacing: 4px; font-size: 24px; }
+</style>
+</head>
+<body>
+  <div class="label">ANDROID XR • SPIEL</div>
+  <div class="panel game">
+    <div class="bar">
+      <div style="color:#94A3B8;font-size:24px">← Menü</div>
+      <div class="badge">Schwer  •  9×9</div>
+      <div class="timer">12:04</div>
+    </div>
+    <div class="board" id="board"></div>
+  </div>
+  <div class="panel side">
+    <h3>STEUERUNG</h3>
+    <div class="tools">
+      <div class="tool"><div class="e">✏️</div><div class="l">Notizen</div></div>
+      <div class="tool"><div class="e">↩️</div><div class="l">Undo</div></div>
+      <div class="tool"><div class="e">🧹</div><div class="l">Radierer</div></div>
+      <div class="tool"><div class="e">💡</div><div class="l">Tipp</div></div>
+    </div>
+    <h3>ZAHLEN</h3>
+    <div class="pad" id="pad"></div>
+  </div>
+  <script>
+    const puzzle = [
+      [5,3,0,0,7,0,0,0,0],[6,0,0,1,9,5,0,0,0],[0,9,8,0,0,0,0,6,0],
+      [8,0,0,0,6,0,0,0,3],[4,0,0,8,0,3,0,0,1],[7,0,0,0,2,0,0,0,6],
+      [0,6,0,0,0,0,2,8,0],[0,0,0,4,1,9,0,0,5],[0,0,0,0,8,0,0,7,9]
+    ];
+    const user = {'0,2':2,'2,0':1,'4,4':5,'7,6':3};
+    const board = document.getElementById('board');
+    for (let r=0;r<9;r++) for (let c=0;c<9;c++) {
+      const d = document.createElement('div');
+      d.className = 'cell';
+      const g = puzzle[r][c], u = user[`${r},${c}`];
+      if (g) { d.classList.add('given'); d.textContent = g; }
+      else if (u) { d.classList.add('user'); d.textContent = u; }
+      if (r===0 && c===2) d.classList.add('sel');
+      else if (r===0 || c===2 || (Math.floor(r/3)===0 && Math.floor(c/3)===0)) d.classList.add('peer');
+      board.appendChild(d);
+    }
+    const pad = document.getElementById('pad');
+    for (let n=1;n<=9;n++) {
+      const d = document.createElement('div');
+      d.className = 'num';
+      d.innerHTML = `<div class="n">${n}</div><div class="r">${Math.max(0,9-n)}</div>`;
+      pad.appendChild(d);
+    }
+  </script>
+</body>
+</html>

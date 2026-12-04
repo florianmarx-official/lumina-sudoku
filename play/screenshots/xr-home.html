@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8"/>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 3840px; height: 2400px; overflow: hidden;
+    font-family: "Segoe UI", system-ui, sans-serif;
+    color: #E2E8F0;
+    background:
+      radial-gradient(ellipse 80% 60% at 50% 40%, rgba(99,102,241,.25), transparent 60%),
+      radial-gradient(ellipse 50% 40% at 20% 70%, rgba(34,211,238,.12), transparent 50%),
+      radial-gradient(ellipse 40% 50% at 80% 30%, rgba(167,139,250,.15), transparent 50%),
+      linear-gradient(180deg, #050810 0%, #0B1120 40%, #111827 100%);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .space {
+    width: 3200px; height: 1900px; position: relative;
+    display: flex; align-items: center; justify-content: center; gap: 80px;
+  }
+  .panel {
+    background: rgba(17,24,39,.75); backdrop-filter: blur(24px);
+    border: 1px solid rgba(148,163,184,.25); border-radius: 40px;
+    box-shadow: 0 40px 120px rgba(0,0,0,.45), 0 0 80px rgba(99,102,241,.15);
+  }
+  .main { width: 1400px; padding: 64px 72px; }
+  .main h1 { font-size: 72px; letter-spacing: 10px; color: #fff; text-align: center; }
+  .main .brand { font-size: 24px; color: #6366F1; letter-spacing: 8px; text-align: center; margin: 10px 0 36px; font-weight: 600; }
+  .main .sub { text-align: center; color: #94A3B8; font-size: 28px; margin-bottom: 48px; }
+  .hero {
+    height: 420px; border-radius: 32px; margin-bottom: 40px;
+    background: linear-gradient(135deg, rgba(30,58,138,.8), rgba(49,46,129,.7));
+    border: 1px solid rgba(99,102,241,.4);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .hero-grid { display: grid; grid-template-columns: repeat(4, 80px); gap: 12px; }
+  .hero-grid span {
+    width: 80px; height: 80px; border-radius: 14px; background: rgba(99,102,241,.35);
+    border: 1px solid rgba(34,211,238,.4); color: #A5B4FC;
+    display:flex; align-items:center; justify-content:center; font-weight:700; font-size:32px;
+  }
+  .cards { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 24px; }
+  .card { border-radius: 28px; padding: 32px; min-height: 180px; }
+  .easy { background: linear-gradient(145deg, rgba(15,76,92,.9), rgba(30,58,95,.9)); }
+  .med { background: linear-gradient(145deg, rgba(20,83,45,.9), rgba(5,46,22,.9)); }
+  .hard { background: linear-gradient(145deg, rgba(76,29,149,.9), rgba(46,16,101,.9)); }
+  .card .l { font-size: 18px; letter-spacing: 2px; font-weight: 700; margin-bottom: 10px; }
+  .easy .l { color: #22D3EE; } .med .l { color: #34D399; } .hard .l { color: #F472B6; }
+  .card .m { font-size: 28px; color: #fff; }
+  .float {
+    width: 720px; padding: 48px 40px;
+    transform: perspective(1200px) rotateY(-8deg);
+  }
+  .float h3 { font-size: 28px; color: #fff; margin-bottom: 24px; }
+  .chip { padding: 20px 24px; border-radius: 18px; background: rgba(30,41,55,.9); margin-bottom: 14px; font-size: 22px; }
+  .chip.on { background: rgba(99,102,241,.85); }
+  .badge {
+    position: absolute; top: 80px; left: 50%; transform: translateX(-50%);
+    color: rgba(255,255,255,.5); font-size: 22px; letter-spacing: 4px;
+  }
+</style>
+</head>
+<body>
+  <div class="badge">ANDROID XR</div>
+  <div class="space">
+    <div class="panel main">
+      <h1>LUMINA</h1>
+      <div class="brand">SUDOKU</div>
+      <div class="sub">Immersives Rätseln • 4×4 · 6×6 · 9×9</div>
+      <div class="hero">
+        <div class="hero-grid">
+          <span>1</span><span>2</span><span></span><span>4</span>
+          <span></span><span>3</span><span>1</span><span></span>
+          <span>2</span><span></span><span>4</span><span>3</span>
+          <span>4</span><span>1</span><span></span><span>2</span>
+        </div>
+      </div>
+      <div class="cards">
+        <div class="card easy"><div class="l">LEICHT 4×4</div><div class="m">Einstieg</div></div>
+        <div class="card med"><div class="l">MITTEL 6×6</div><div class="m">Balance</div></div>
+        <div class="card hard"><div class="l">SCHWER 9×9</div><div class="m">Klassik</div></div>
+      </div>
+    </div>
+    <div class="panel float">
+      <h3>🏆 Highscores</h3>
+      <div class="chip on">Mittel 6×6</div>
+      <div class="chip">#1 SudokuMaster  01:48</div>
+      <div class="chip">#2 PuzzlePro  02:15</div>
+      <div class="chip">#3 GridNinja  02:41</div>
+    </div>
+  </div>
+</body>
+</html>

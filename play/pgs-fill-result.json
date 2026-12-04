@@ -1,0 +1,217 @@
+[
+  {
+    "id": "CgkIv5OmtLkREAIQAg",
+    "name": "Leaf wind",
+    "start": {
+      "name": "Leaf wind",
+      "desc": "Ride a leaf-wind gust.",
+      "replace": true,
+      "saveDisabled": false,
+      "savePresent": true
+    },
+    "afterUpload": {
+      "name": "Leaf wind",
+      "desc": "Ride a leaf-wind gust.",
+      "replace": true,
+      "saveDisabled": false,
+      "savePresent": true
+    },
+    "click": "clicked",
+    "afterSave": {
+      "name": "Leaf wind",
+      "desc": "Ride a leaf-wind gust.",
+      "replace": true,
+      "saveDisabled": true,
+      "savePresent": true
+    }
+  },
+  {
+    "id": "CgkIv5OmtLkREAIQAQ",
+    "name": "Spring start",
+    "start": {
+      "name": "Spring start",
+      "desc": "Complete the first hop.",
+      "replace": false,
+      "saveDisabled": true,
+      "savePresent": true
+    },
+    "uploaded": true,
+    "afterUpload": {
+      "name": "Spring start",
+      "desc": "Complete the first hop.",
+      "replace": true,
+      "saveDisabled": false,
+      "savePresent": true
+    },
+    "click": "clicked",
+    "afterSave": {
+      "name": "Spring start",
+      "desc": "Complete the first hop.",
+      "replace": true,
+      "saveDisabled": true,
+      "savePresent": true
+    }
+  },
+  {
+    "id": "CgkIv5OmtLkREAIQAw",
+    "name": "Firefly jar",
+    "start": {
+      "name": "Firefly jar",
+      "desc": "Use a firefly jar.",
+      "replace": false,
+      "saveDisabled": true,
+      "savePresent": true
+    },
+    "uploaded": true,
+    "afterUpload": {
+      "name": "Firefly jar",
+      "desc": "Use a firefly jar.",
+      "replace": true,
+      "saveDisabled": false,
+      "savePresent": true
+    },
+    "click": "clicked",
+    "afterSave": {
+      "name": "Firefly jar",
+      "desc": "Use a firefly jar.",
+      "replace": true,
+      "saveDisabled": true,
+      "savePresent": true
+    }
+  },
+  {
+    "id": "CgkIv5OmtLkREAIQBA",
+    "name": "Moss kick",
+    "start": {
+      "name": "Moss kick",
+      "desc": "Kick off a moss wall.",
+      "replace": false,
+      "saveDisabled": true,
+      "savePresent": true
+    },
+    "uploaded": true,
+    "afterUpload": {
+      "name": "Moss kick",
+      "desc": "Kick off a moss wall.",
+      "replace": true,
+      "saveDisabled": false,
+      "savePresent": true
+    },
+    "click": "clicked",
+    "afterSave": {
+      "name": "Moss kick",
+      "desc": "Kick off a moss wall.",
+      "replace": true,
+      "saveDisabled": true,
+      "savePresent": true
+    }
+  },
+  {
+    "id": "CgkIv5OmtLkREAIQBQ",
+    "name": "Thorn pass",
+    "start": {
+      "name": "Thorn pass",
+      "desc": "Pass a thorn vine without crashing.",
+      "replace": false,
+      "saveDisabled": true,
+      "savePresent": true
+    },
+    "uploaded": true,
+    "afterUpload": {
+      "name": "Thorn pass",
+      "desc": "Pass a thorn vine without crashing.",
+      "replace": true,
+      "saveDisabled": false,
+      "savePresent": true
+    },
+    "click": "clicked",
+    "afterSave": {
+      "name": "Thorn pass",
+      "desc": "Pass a thorn vine without crashing.",
+      "replace": true,
+      "saveDisabled": true,
+      "savePresent": true
+    }
+  },
+  {
+    "id": "CgkIv5OmtLkREAIQBg",
+    "name": "Spring core",
+    "start": {
+      "name": "Spring core",
+      "desc": "Reach 150 m in one flight.",
+      "replace": false,
+      "saveDisabled": true,
+      "savePresent": true
+    },
+    "uploaded": true,
+    "afterUpload": {
+      "name": "Spring core",
+      "desc": "Reach 150 m in one flight.",
+      "replace": true,
+      "saveDisabled": false,
+      "savePresent": true
+    },
+    "click": "clicked",
+    "afterSave": {
+      "name": "Spring core",
+      "desc": "Reach 150 m in one flight.",
+      "replace": true,
+      "saveDisabled": true,
+      "savePresent": true
+    }
+  },
+  {
+    "id": "CgkIv5OmtLkREAIQBw",
+    "name": "Long flight",
+    "start": {
+      "name": "Long flight",
+      "desc": "Reach 400 m in one flight.",
+      "replace": false,
+      "saveDisabled": true,
+      "savePresent": true
+    },
+    "uploaded": true,
+    "afterUpload": {
+      "name": "Long flight",
+      "desc": "Reach 400 m in one flight.",
+      "replace": true,
+      "saveDisabled": false,
+      "savePresent": true
+    },
+    "click": "clicked",
+    "afterSave": {
+      "name": "Long flight",
+      "desc": "Reach 400 m in one flight.",
+      "replace": true,
+      "saveDisabled": true,
+      "savePresent": true
+    }
+  },
+  {
+    "id": "CgkIv5OmtLkREAIQCA",
+    "name": "Summit hamster",
+    "start": {
+      "name": "Summit hamster",
+      "desc": "Reach 800 m in one flight.",
+      "replace": false,
+      "saveDisabled": true,
+      "savePresent": true
+    },
+    "uploaded": true,
+    "afterUpload": {
+      "name": "Summit hamster",
+      "desc": "Reach 800 m in one flight.",
+      "replace": true,
+      "saveDisabled": false,
+      "savePresent": true
+    },
+    "click": "clicked",
+    "afterSave": {
+      "name": "Summit hamster",
+      "desc": "Reach 800 m in one flight.",
+      "replace": true,
+      "saveDisabled": true,
+      "savePresent": true
+    }
+  }
+]

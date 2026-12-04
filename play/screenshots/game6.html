@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8"/>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 1080px; height: 1920px; overflow: hidden;
+    font-family: "Segoe UI", system-ui, sans-serif;
+    background: #0B1120; color: #E2E8F0;
+    padding: 52px 44px 56px;
+    display: flex; flex-direction: column; align-items: center;
+  }
+  .bar { width: 100%; display: flex; align-items: center; justify-content: space-between; margin-bottom: 40px; }
+  .back { color: #94A3B8; font-size: 26px; }
+  .badge {
+    background: #1E2937; color: #34D399; padding: 12px 28px; border-radius: 999px;
+    font-size: 24px; font-weight: 600;
+  }
+  .timer { color: #22D3EE; font-size: 32px; font-weight: 700; }
+  .board {
+    width: 920px; height: 920px; border-radius: 26px; background: #1E2937;
+    border: 4px solid #334155; display: grid;
+    grid-template-columns: repeat(6, 1fr); grid-template-rows: repeat(6, 1fr);
+  }
+  .cell {
+    display: flex; align-items: center; justify-content: center;
+    font-size: 48px; font-weight: 600; border: 1px solid #334155;
+  }
+  .cell.given { color: #E2E8F0; font-weight: 700; }
+  .cell.user { color: #A5B4FC; }
+  .cell.sel { background: #4338CA; color: #fff; }
+  .cell.peer { background: rgba(30,58,138,.4); }
+  /* 2x3 blocks: thick every 3 cols, every 2 rows */
+  .cell:nth-child(3n) { border-right: 3px solid #475569; }
+  .cell:nth-child(6n) { border-right: none; }
+  .cell:nth-child(n+7):nth-child(-n+12),
+  .cell:nth-child(n+19):nth-child(-n+24) { border-bottom: 3px solid #475569; }
+  .tools { margin-top: 44px; width: 100%; display: flex; justify-content: space-around; }
+  .tool { width: 150px; text-align: center; background: #111827; border-radius: 22px; padding: 18px 8px; }
+  .tool .e { font-size: 32px; } .tool .l { font-size: 18px; color: #94A3B8; margin-top: 6px; }
+  .pad { margin-top: 36px; width: 100%; display: flex; justify-content: space-between; gap: 12px; }
+  .num {
+    flex: 1; aspect-ratio: 1; max-width: 140px; border-radius: 50%; background: #111827;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+  }
+  .num .n { font-size: 36px; font-weight: 700; color: #fff; }
+  .num .r { font-size: 16px; color: #6366F1; }
+</style>
+</head>
+<body>
+  <div class="bar">
+    <div class="back">← Zurück</div>
+    <div class="badge">Mittel  •  6×6</div>
+    <div class="timer">01:52</div>
+  </div>
+  <div class="board" id="board"></div>
+  <div class="tools">
+    <div class="tool"><div class="e">✏️</div><div class="l">Notizen</div></div>
+    <div class="tool"><div class="e">↩️</div><div class="l">Undo</div></div>
+    <div class="tool"><div class="e">🧹</div><div class="l">Radierer</div></div>
+    <div class="tool"><div class="e">💡</div><div class="l">Tipp</div></div>
+  </div>
+  <div class="pad" id="pad"></div>
+  <script>
+    const puzzle = [
+      [1,0,3,0,5,6],
+      [0,5,0,1,0,3],
+      [3,1,0,0,6,0],
+      [0,0,5,3,0,1],
+      [5,0,1,0,3,0],
+      [0,3,0,5,1,0]
+    ];
+    const user = {'0,1':2,'1,0':6,'2,2':4,'3,1':6,'4,5':2,'5,0':2};
+    const board = document.getElementById('board');
+    for (let r=0;r<6;r++) for (let c=0;c<6;c++) {
+      const d = document.createElement('div');
+      d.className = 'cell';
+      const g = puzzle[r][c];
+      const u = user[`${r},${c}`];
+      if (g) { d.classList.add('given'); d.textContent = g; }
+      else if (u) { d.classList.add('user'); d.textContent = u; }
+      if (r===1 && c===2) d.classList.add('sel');
+      else if (r===1 || c===2 || (Math.floor(r/2)===0 && Math.floor(c/3)===0)) d.classList.add('peer');
+      board.appendChild(d);
+    }
+    const pad = document.getElementById('pad');
+    for (let n=1;n<=6;n++) {
+      const d = document.createElement('div');
+      d.className = 'num';
+      d.innerHTML = `<div class="n">${n}</div><div class="r">${7-n}</div>`;
+      pad.appendChild(d);
+    }
+  </script>
+</body>
+</html>

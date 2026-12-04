@@ -1,0 +1,86 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /leaderboard/{difficulty}/scores/{playerId} {
+      allow read: if true;
+      allow create, update: if
+        difficulty in ['EASY', 'MEDIUM', 'HARD', 'EXPERT', 'EXTREME', 'IMPOSSIBLE']
+        && request.resource.data.keys().hasAll(['displayName', 'bestTimeMs', 'updatedAt', 'difficulty'])
+        && request.resource.data.displayName is string
+        && request.resource.data.displayName.size() > 0
+        && request.resource.data.displayName.size() <= 24
+        && (request.resource.data.bestTimeMs is int || request.resource.data.bestTimeMs is float)
+        && request.resource.data.bestTimeMs > 0
+        && request.resource.data.bestTimeMs < 86400000
+        && request.resource.data.difficulty is string
+        && request.resource.data.difficulty == difficulty;
+      // Owner may delete own leftover score docs after account merge
+      allow delete: if request.auth != null && request.auth.uid == playerId;
+    }
+
+    // Lumina Crossword highscores (score + time; Google Auth required for write)
+    match /crossword_leaderboard/{difficulty}/scores/{playerId} {
+      allow read: if true;
+      allow create, update: if
+        request.auth != null
+        && request.auth.uid == playerId
+        && difficulty in ['EASY', 'MEDIUM', 'HARD', 'VERY_HARD', 'EXTREME', 'IMPOSSIBLE']
+        && request.resource.data.keys().hasAll(['displayName', 'bestScore', 'bestTimeMs', 'updatedAt', 'difficulty'])
+        && request.resource.data.displayName is string
+        && request.resource.data.displayName.size() > 0
+        && request.resource.data.displayName.size() <= 24
+        && request.resource.data.bestScore is int
+        && request.resource.data.bestScore > 0
+        && request.resource.data.bestScore < 100000000
+        && request.resource.data.bestTimeMs is int
+        && request.resource.data.bestTimeMs > 0
+        && request.resource.data.bestTimeMs < 86400000
+        && request.resource.data.difficulty is string
+        && request.resource.data.difficulty == difficulty;
+      allow delete: if request.auth != null && request.auth.uid == playerId;
+    }
+
+    // Lumina PingPong online highscores (points, higher is better)
+    match /pingpong_leaderboard/{difficulty}/scores/{playerId} {
+      allow read: if true;
+      allow create, update: if
+        difficulty in ['EASY', 'MEDIUM', 'HARD', 'VERY_HARD', 'EXTREME', 'IMPOSSIBLE']
+        && request.resource.data.keys().hasAll(['displayName', 'score', 'wins', 'updatedAt', 'difficulty'])
+        && request.resource.data.displayName is string
+        && request.resource.data.displayName.size() > 0
+        && request.resource.data.displayName.size() <= 24
+        && (request.resource.data.score is int || request.resource.data.score is float)
+        && request.resource.data.score >= 0
+        && request.resource.data.score < 100000000
+        && (request.resource.data.wins is int || request.resource.data.wins is float)
+        && request.resource.data.wins >= 0
+        && request.resource.data.difficulty is string
+        && request.resource.data.difficulty == difficulty;
+      allow delete: if request.auth != null && request.auth.uid == playerId;
+    }
+
+    // Cloud backup of stats / streak / best times (Google or Play Games login)
+    match /alpine_rush_leaderboard/global/scores/{playerId} {
+      allow read: if true;
+      allow create, update: if
+        request.auth != null
+        && request.auth.uid == playerId
+        && request.resource.data.keys().hasAll(['displayName', 'distance', 'updatedAt'])
+        && request.resource.data.displayName is string
+        && request.resource.data.displayName.size() > 0
+        && request.resource.data.displayName.size() <= 24
+        && request.resource.data.distance is int
+        && request.resource.data.distance > 0
+        && request.resource.data.distance < 100000000;
+      allow delete: if request.auth != null && request.auth.uid == playerId;
+    }
+
+    match /users/{userId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+
+      match /data/{docId} {
+        allow read, write: if request.auth != null && request.auth.uid == userId;
+      }
+    }
+  }
+}

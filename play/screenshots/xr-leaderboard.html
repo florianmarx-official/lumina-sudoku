@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8"/>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 3840px; height: 2400px; overflow: hidden;
+    font-family: "Segoe UI", system-ui, sans-serif; color: #E2E8F0;
+    background:
+      radial-gradient(ellipse 60% 50% at 50% 45%, rgba(99,102,241,.22), transparent 60%),
+      #050810;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .panel {
+    width: 2800px; padding: 72px 80px;
+    background: rgba(17,24,39,.8); backdrop-filter: blur(24px);
+    border: 1px solid rgba(148,163,184,.28); border-radius: 48px;
+    box-shadow: 0 50px 140px rgba(0,0,0,.5);
+  }
+  h1 { text-align: center; font-size: 56px; color: #fff; margin-bottom: 12px; }
+  .you { text-align: center; color: #94A3B8; font-size: 26px; margin-bottom: 48px; }
+  .layout { display: grid; grid-template-columns: 480px 1fr; gap: 48px; }
+  .chip { padding: 28px 32px; border-radius: 24px; background: rgba(30,41,55,.95); margin-bottom: 16px; font-size: 28px; font-weight: 600; }
+  .chip.on { background: rgba(99,102,241,.9); }
+  .mine { margin-top: 32px; background: rgba(15,23,42,.9); border-radius: 24px; padding: 32px; }
+  .mine .l { color: #94A3B8; font-size: 20px; } .mine .t { color: #22D3EE; font-size: 56px; font-weight: 700; margin-top: 8px; }
+  .row { background: rgba(15,23,42,.9); border-radius: 22px; padding: 28px 36px; margin-bottom: 16px; display: flex; align-items: center; gap: 24px; }
+  .row.me { background: rgba(99,102,241,.28); border: 1px solid rgba(99,102,241,.45); }
+  .rank { width: 90px; font-weight: 800; font-size: 32px; }
+  .g { color: #FBBF24; } .s { color: #CBD5E1; } .b { color: #CD7F32; }
+  .who { flex: 1; font-size: 32px; } .time { color: #22D3EE; font-size: 32px; font-weight: 700; }
+  .label { position: absolute; top: 100px; left: 50%; transform: translateX(-50%); color: rgba(255,255,255,.4); letter-spacing: 4px; font-size: 24px; }
+</style>
+</head>
+<body>
+  <div class="label">ANDROID XR • HIGHSCORES</div>
+  <div class="panel">
+    <h1>🏆 Highscores</h1>
+    <div class="you">Du: PuzzlePro  •  Rangliste im Raum</div>
+    <div class="layout">
+      <div>
+        <div class="chip">Leicht 4×4</div>
+        <div class="chip on">Mittel 6×6</div>
+        <div class="chip">Schwer 9×9</div>
+        <div class="mine"><div class="l">Deine Bestzeit</div><div class="t">02:15</div></div>
+      </div>
+      <div>
+        <div class="row"><div class="rank g">#1</div><div class="who">SudokuMaster</div><div class="time">01:48</div></div>
+        <div class="row me"><div class="rank s">#2</div><div class="who">PuzzlePro (du)</div><div class="time">02:15</div></div>
+        <div class="row"><div class="rank b">#3</div><div class="who">GridNinja</div><div class="time">02:41</div></div>
+        <div class="row"><div class="rank" style="color:#94A3B8">#4</div><div class="who">LuminaFan</div><div class="time">03:05</div></div>
+        <div class="row"><div class="rank" style="color:#94A3B8">#5</div><div class="who">XRPlayer</div><div class="time">03:22</div></div>
+        <div class="row"><div class="rank" style="color:#94A3B8">#6</div><div class="who">SpatialAce</div><div class="time">04:01</div></div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8"/>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 2560px; height: 1440px; overflow: hidden;
+    font-family: "Segoe UI", system-ui, sans-serif;
+    background: linear-gradient(145deg, #0a0f1c, #152238 50%, #0B1120);
+    color: #E2E8F0;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .win {
+    width: 1600px; border-radius: 28px; background: #0B1120; border: 1px solid #334155;
+    box-shadow: 0 40px 120px rgba(0,0,0,.55); padding: 64px 80px;
+    display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 60px; align-items: center;
+  }
+  .tag { color: #34D399; letter-spacing: 6px; font-size: 20px; font-weight: 600; margin-bottom: 12px; }
+  h1 { font-size: 48px; color: #fff; margin-bottom: 10px; }
+  .sub { color: #6366F1; font-size: 24px; margin-bottom: 32px; }
+  .art {
+    width: 200px; height: 200px; border-radius: 32px; margin-bottom: 28px;
+    background: linear-gradient(145deg, #312E81, #0F172A); border: 2px solid #4338CA;
+    display: flex; align-items: center; justify-content: center; font-size: 80px;
+  }
+  .timebox { display: inline-block; background: #111827; border-radius: 28px; padding: 28px 64px; }
+  .timebox .t { font-size: 72px; font-weight: 700; color: #22D3EE; }
+  .timebox .l { font-size: 16px; color: #94A3B8; margin-top: 4px; text-align: center; }
+  .ok { color: #10B981; font-size: 22px; font-weight: 600; margin-bottom: 28px; }
+  .btn {
+    width: 100%; height: 80px; border-radius: 20px; background: #6366F1; color: #fff;
+    font-size: 24px; font-weight: 700; display: flex; align-items: center; justify-content: center; margin-bottom: 14px;
+  }
+  .btn2 {
+    width: 100%; height: 72px; border-radius: 20px; border: 2px solid #334155; color: #E2E8F0;
+    font-size: 20px; display: flex; align-items: center; justify-content: center; margin-bottom: 14px;
+  }
+  .share { text-align: center; color: #22D3EE; font-size: 20px; margin-top: 8px; }
+</style>
+</head>
+<body>
+  <div class="win">
+    <div>
+      <div class="tag">PERFEKT!</div>
+      <h1>Puzzle abgeschlossen</h1>
+      <div class="sub">Schwer • 9×9 • PC</div>
+      <div class="art">🎉</div>
+      <div class="timebox"><div class="t">08:30</div><div class="l">Zeit</div></div>
+    </div>
+    <div>
+      <div class="ok">Ohne Tipps gelöst ★</div>
+      <div class="btn">Neues Puzzle →</div>
+      <div class="btn2">Nochmal versuchen</div>
+      <div class="btn2">Zum Menü</div>
+      <div class="share">📤 Erfolg teilen</div>
+    </div>
+  </div>
+</body>
+</html>

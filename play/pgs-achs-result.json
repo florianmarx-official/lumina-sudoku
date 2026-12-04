@@ -1,0 +1,90 @@
+[
+  {
+    "id": "CgkIv5OmtLkREAIQAQ",
+    "name": "Spring start",
+    "put": {
+      "name": "Spring start",
+      "desc": "Complete the first hop.",
+      "points": 5
+    },
+    "iconErr": 503,
+    "iconMsg": "Service Unavailable"
+  },
+  {
+    "id": "CgkIv5OmtLkREAIQAg",
+    "name": "Leaf wind",
+    "put": {
+      "name": "Leaf wind",
+      "desc": "Ride a leaf-wind gust.",
+      "points": 10
+    },
+    "iconErr": 503,
+    "iconMsg": "Service Unavailable"
+  },
+  {
+    "id": "CgkIv5OmtLkREAIQAw",
+    "name": "Firefly jar",
+    "put": {
+      "name": "Firefly jar",
+      "desc": "Use a firefly jar.",
+      "points": 10
+    },
+    "iconErr": 503,
+    "iconMsg": "Service Unavailable"
+  },
+  {
+    "id": "CgkIv5OmtLkREAIQBA",
+    "name": "Moss kick",
+    "put": {
+      "name": "Moss kick",
+      "desc": "Kick off a moss wall.",
+      "points": 15
+    },
+    "iconErr": 503,
+    "iconMsg": "Service Unavailable"
+  },
+  {
+    "id": "CgkIv5OmtLkREAIQBQ",
+    "name": "Thorn pass",
+    "put": {
+      "name": "Thorn pass",
+      "desc": "Pass a thorn vine without crashing.",
+      "points": 15
+    },
+    "iconErr": 503,
+    "iconMsg": "Service Unavailable"
+  },
+  {
+    "id": "CgkIv5OmtLkREAIQBg",
+    "name": "Spring core",
+    "put": {
+      "name": "Spring core",
+      "desc": "Reach 150 m in one flight.",
+      "points": 20
+    },
+    "iconErr": 503,
+    "iconMsg": "Service Unavailable"
+  },
+  {
+    "id": "CgkIv5OmtLkREAIQBw",
+    "name": "Long flight",
+    "put": {
+      "name": "Long flight",
+      "desc": "Reach 400 m in one flight.",
+      "points": 25
+    },
+    "iconErr": 503,
+    "iconMsg": "Service Unavailable"
+  },
+  {
+    "id": "CgkIv5OmtLkREAIQCA",
+    "name": "Summit hamster",
+    "put": {
+      "name": "Summit hamster",
+      "desc": "Reach 800 m in one flight.",
+      "points": 50
+    },
+    "iconErr": 503,
+    "iconMsg": "Service Unavailable"
+  }
+]

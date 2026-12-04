@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<deku-config>
+    <!-- Brett sitzt in der Mitte, Ziffern unten. Der Griff bleibt oben rechts. -->
+    <default-entrypoint-position orientation="portrait" value="TOP_RIGHT" />
+    <default-entrypoint-position orientation="landscape" value="TOP_RIGHT" />
+</deku-config>

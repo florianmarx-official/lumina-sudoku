@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8"/>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 1080px; height: 1920px; overflow: hidden;
+    font-family: "Segoe UI", system-ui, sans-serif;
+    background: #0B1120; color: #E2E8F0;
+    padding: 64px 48px;
+  }
+  .top { display: flex; align-items: center; margin-bottom: 16px; }
+  .back { color: #94A3B8; font-size: 28px; width: 180px; }
+  .title { flex: 1; text-align: center; font-size: 40px; font-weight: 700; color: #fff; }
+  .namebtn { width: 180px; text-align: right; color: #6366F1; font-size: 28px; font-weight: 600; }
+  .you { text-align: center; color: #94A3B8; font-size: 24px; margin-bottom: 32px; }
+  .chips { display: flex; gap: 16px; margin-bottom: 28px; }
+  .chip {
+    flex: 1; text-align: center; padding: 18px 8px; border-radius: 999px;
+    background: #1E2937; color: rgba(255,255,255,.85); font-size: 22px; font-weight: 600;
+  }
+  .chip.on { background: #6366F1; color: #fff; }
+  .mine {
+    background: #111827; border-radius: 24px; padding: 28px 32px; margin-bottom: 28px;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .mine span:last-child { color: #22D3EE; font-size: 34px; font-weight: 700; }
+  .mine span:first-child { font-size: 26px; color: #fff; }
+  .row {
+    background: #111827; border-radius: 22px; padding: 26px 28px; margin-bottom: 16px;
+    display: flex; align-items: center; gap: 20px;
+  }
+  .row.me { background: rgba(99,102,241,.25); border: 1px solid rgba(99,102,241,.4); }
+  .rank { width: 70px; font-weight: 800; font-size: 28px; }
+  .rank.g { color: #FBBF24; }
+  .rank.s { color: #CBD5E1; }
+  .rank.b { color: #CD7F32; }
+  .who { flex: 1; font-size: 28px; color: #fff; }
+  .time { color: #22D3EE; font-size: 28px; font-weight: 700; }
+  .hero {
+    margin-top: 40px; text-align: center; color: #64748B; font-size: 22px;
+  }
+</style>
+</head>
+<body>
+  <div class="top">
+    <div class="back">← Zurück</div>
+    <div class="title">Highscores</div>
+    <div class="namebtn">Name</div>
+  </div>
+  <div class="you">Du: PuzzlePro</div>
+  <div class="chips">
+    <div class="chip">Leicht 4×4</div>
+    <div class="chip on">Mittel 6×6</div>
+    <div class="chip">Schwer 9×9</div>
+  </div>
+  <div class="mine">
+    <span>Deine Bestzeit</span>
+    <span>02:15</span>
+  </div>
+  <div class="row"><div class="rank g">#1</div><div class="who">SudokuMaster</div><div class="time">01:48</div></div>
+  <div class="row me"><div class="rank s">#2</div><div class="who">PuzzlePro (du)</div><div class="time">02:15</div></div>
+  <div class="row"><div class="rank b">#3</div><div class="who">GridNinja</div><div class="time">02:41</div></div>
+  <div class="row"><div class="rank" style="color:#94A3B8">#4</div><div class="who">LuminaFan</div><div class="time">03:05</div></div>
+  <div class="row"><div class="rank" style="color:#94A3B8">#5</div><div class="who">RätselRex</div><div class="time">03:22</div></div>
+  <div class="row"><div class="rank" style="color:#94A3B8">#6</div><div class="who">BlockBreaker</div><div class="time">04:01</div></div>
+  <div class="row"><div class="rank" style="color:#94A3B8">#7</div><div class="who">CellWizard</div><div class="time">04:37</div></div>
+  <div class="hero">🏆 Online-Highscores über alle Geräte</div>
+</body>
+</html>

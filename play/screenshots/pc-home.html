@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8"/>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 2560px; height: 1440px; overflow: hidden;
+    font-family: "Segoe UI", system-ui, sans-serif;
+    background: linear-gradient(145deg, #0a0f1c 0%, #152238 50%, #0B1120 100%);
+    color: #E2E8F0;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .desktop {
+    width: 2200px; height: 1240px; border-radius: 20px;
+    background: #0B1120; border: 1px solid #334155;
+    box-shadow: 0 40px 120px rgba(0,0,0,.55);
+    display: grid; grid-template-columns: 280px 1fr; overflow: hidden;
+  }
+  .rail {
+    background: #111827; border-right: 1px solid #1E2937;
+    padding: 36px 20px; display: flex; flex-direction: column; gap: 12px;
+  }
+  .logo { text-align: center; margin-bottom: 28px; }
+  .logo h1 { font-size: 28px; letter-spacing: 4px; color: #fff; }
+  .logo p { font-size: 12px; color: #6366F1; letter-spacing: 3px; margin-top: 4px; }
+  .nav {
+    padding: 16px 18px; border-radius: 14px; color: #94A3B8; font-size: 18px; cursor: default;
+  }
+  .nav.on { background: rgba(99,102,241,.2); color: #A5B4FC; font-weight: 600; }
+  .content { padding: 40px 48px; display: grid; grid-template-columns: 1.1fr 1fr; gap: 36px; }
+  .hero {
+    border-radius: 28px; min-height: 360px;
+    background: linear-gradient(135deg, #1E3A8A, #312E81 55%, #0F172A);
+    border: 1px solid #334155;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px;
+  }
+  .hero-grid { display: grid; grid-template-columns: repeat(4, 64px); gap: 10px; }
+  .hero-grid span {
+    width: 64px; height: 64px; border-radius: 12px; background: rgba(99,102,241,.35);
+    border: 1px solid rgba(34,211,238,.35); color: #A5B4FC;
+    display:flex; align-items:center; justify-content:center; font-weight:700; font-size:24px;
+  }
+  .hero h2 { font-size: 36px; color: #fff; }
+  .hero .sub { color: #94A3B8; font-size: 20px; }
+  .daily {
+    margin-top: 24px; border-radius: 24px; padding: 28px 32px;
+    background: linear-gradient(120deg, #1E3A8A, #4C1D95);
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .daily .tag { color: #22D3EE; font-size: 14px; letter-spacing: 2px; font-weight: 600; }
+  .daily h3 { font-size: 28px; margin: 6px 0; color: #fff; }
+  .cards { display: flex; flex-direction: column; gap: 16px; }
+  .card {
+    border-radius: 22px; padding: 26px 28px;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .easy { background: linear-gradient(120deg, #0F4C5C, #1E3A5F); }
+  .med { background: linear-gradient(120deg, #14532D, #052E16); }
+  .hard { background: linear-gradient(120deg, #4C1D95, #2E1065); }
+  .label { font-size: 16px; letter-spacing: 2px; font-weight: 700; margin-bottom: 6px; }
+  .easy .label { color: #22D3EE; } .med .label { color: #34D399; } .hard .label { color: #F472B6; }
+  .badge {
+    display: inline-block; margin-left: 10px; padding: 3px 12px; border-radius: 999px;
+    background: rgba(255,255,255,.12); color: #fff; font-size: 14px;
+  }
+  .meta { color: #fff; font-size: 22px; }
+  .best { margin-top: 4px; font-size: 18px; opacity: .9; }
+  .titlebar {
+    position: absolute; top: 48px; left: 50%; transform: translateX(-50%);
+    width: 2200px; display: flex; gap: 8px; padding: 0 16px;
+  }
+  .dot { width: 14px; height: 14px; border-radius: 50%; }
+  .r { background: #F87171; } .y { background: #FBBF24; } .g { background: #34D399; }
+  .wrap { position: relative; }
+  .caption {
+    position: absolute; bottom: -48px; left: 0; right: 0; text-align: center;
+    color: #64748B; font-size: 18px;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="desktop">
+      <div class="rail">
+        <div class="logo"><h1>LUMINA</h1><p>SUDOKU</p></div>
+        <div class="nav on">🏠  Start</div>
+        <div class="nav">🧩  Spielen</div>
+        <div class="nav">🏆  Highscores</div>
+        <div class="nav">📊  Statistik</div>
+        <div class="nav">⚙️  Einstellungen</div>
+      </div>
+      <div class="content">
+        <div>
+          <div class="hero">
+            <div class="hero-grid">
+              <span>1</span><span>2</span><span></span><span>4</span>
+              <span></span><span>3</span><span>1</span><span></span>
+              <span>2</span><span></span><span>4</span><span>3</span>
+              <span>4</span><span>1</span><span></span><span>2</span>
+            </div>
+            <h2>Modernes Sudoku für große Bildschirme</h2>
+            <div class="sub">4×4 · 6×6 · 9×9  •  Maus & Tastatur geeignet</div>
+          </div>
+          <div class="daily">
+            <div>
+              <div class="tag">HEUTE</div>
+              <h3>Tägliche Challenge</h3>
+            </div>
+            <div style="font-size:28px">🔥 <span style="color:#FBBF24;font-weight:700">3 Tage</span></div>
+          </div>
+        </div>
+        <div class="cards">
+          <div class="card easy">
+            <div>
+              <div class="label">LEICHT <span class="badge">4×4</span></div>
+              <div class="meta">12 gelöst</div>
+              <div class="best" style="color:#22D3EE">Bestzeit: 00:42</div>
+            </div>
+            <div style="color:#22D3EE;font-size:28px">▶</div>
+          </div>
+          <div class="card med">
+            <div>
+              <div class="label">MITTEL <span class="badge">6×6</span></div>
+              <div class="meta">8 gelöst</div>
+              <div class="best" style="color:#34D399">Bestzeit: 02:15</div>
+            </div>
+            <div style="color:#34D399;font-size:28px">▶</div>
+          </div>
+          <div class="card hard">
+            <div>
+              <div class="label">SCHWER <span class="badge">9×9</span></div>
+              <div class="meta">5 gelöst</div>
+              <div class="best" style="color:#F472B6">Bestzeit: 08:30</div>
+            </div>
+            <div style="color:#F472B6;font-size:28px">▶</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="caption">Lumina Sudoku auf PC / Chromebook</div>
+  </div>
+</body>
+</html>

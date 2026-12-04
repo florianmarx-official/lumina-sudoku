@@ -1,0 +1,2 @@
+Stat Id,Event Property Name,Stat Display Name,Stat Description,Icon File Name,Good value direction,Unit
+player_points,currentProgress,Gesamtpunkte,Gesammelte Punkte,progress.png,INCREASING,
