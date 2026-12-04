@@ -93,3 +93,27 @@ Unter `app/src/main/res/drawable/`:
 ---
 
 Entwickelt mit Compose, Material 3 und Imagine.
+
+## Stand Dezember 2026 (Version 1.6.1 / versionCode 30)
+
+Play live: 1.6.0 (versionCode 29), Tag `v1.6.0`.
+
+| Werkzeug / Bibliothek | Version |
+|---|---|
+| Android Gradle Plugin | 9.5.3 (eingebautes Kotlin, neue DSL) |
+| Gradle Wrapper | 9.9.3 |
+| Kotlin / Compose-Compiler / Serialization-Plugin | 2.5.0 |
+| compileSdk / targetSdk / minSdk | 37.1 / 36 / 24 |
+| Compose BOM | 2026.12.00 (+ material-icons-core explizit) |
+| Firebase BoM | 35.2.0 (Hauptmodule statt -ktx) |
+| AndroidX core / lifecycle / activity / navigation / datastore | 1.19.1 / 2.11.1 / 1.13.0 / 2.10.2 / 1.3.0 |
+| kotlinx-serialization-json | 1.13.0 |
+| credentials / googleid | 1.6.0 / 1.2.1 |
+| Play Games v2 | 22.1.0 |
+| play-services-auth | 21.6.0 (22.x entfernt GoogleSignIn – Umstieg noch offen) |
+| desugar_jdk_libs | 2.1.5 |
+
+Build: Android Studio JBR, `gradle.properties` mit `-XX:TieredStopAtLevel=1 -XX:ReservedCodeCacheSize=512m`.
+
+Versionsverwaltung: lokales Git-Repo. Keystore, `keystore.properties`, `google-services.json` und
+`play/play-service-account.json` sind per `.gitignore` ausgeschlossen.

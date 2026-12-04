@@ -36,3 +36,7 @@ play/pgs-fix2.js
 **/node_modules/
 .firebase/
 firebase-debug.log
+
+# local build logs
+build-*.log
+
