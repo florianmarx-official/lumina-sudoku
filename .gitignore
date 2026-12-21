@@ -40,3 +40,10 @@ firebase-debug.log
 # local build logs
 build-*.log
 
+# --- iOS ---
+iosApp/**/xcuserdata/
+iosApp/**/DerivedData/
+iosApp/**/*.xcuserstate
+*.ipa
+*.xcarchive
+

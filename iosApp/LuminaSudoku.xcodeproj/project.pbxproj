@@ -1,0 +1,551 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		313C53435EE181CA2B903CF4 /* LuminaTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = E819FE439C2C4839EA62CA65 /* LuminaTheme.swift */; };
+		3F337578068DC56D037F0730 /* SudokuEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = E152114DE3455C15D7591AC6 /* SudokuEngine.swift */; };
+		4ADCD60772EBE846F4157195 /* HomeScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14CB5848CDF09B7C51F4D97B /* HomeScreen.swift */; };
+		52CF59847FC81FB96AEF9B5B /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = C5A227FB37C2FE7B7550D46F /* PrivacyInfo.xcprivacy */; };
+		6481650D62F119584E620914 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AE769B6F7BB14E6B7250ED2C /* Assets.xcassets */; };
+		8406DA59210168314EB3D2A8 /* KotlinXorWowRandom.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53D4D94FF6E135DFD81C5FD4 /* KotlinXorWowRandom.swift */; };
+		8889FADE8219860FCA9F0BC5 /* GameViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 084633769EB317268C7028AC /* GameViewModel.swift */; };
+		A76B5E695CB0463832C165B6 /* GameStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C416A8A441858D83EDF0309 /* GameStore.swift */; };
+		ABF86D2E9273AC40641753E0 /* WinAndMetaScreens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4980E89A776BE9C13F007079 /* WinAndMetaScreens.swift */; };
+		B005A4AD924EC280DA27BF81 /* GameComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = D199233A125D0805C1AF0546 /* GameComponents.swift */; };
+		B623211F521CE77DDB8D3E62 /* Difficulty.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25557247ED1C4537909D566B /* Difficulty.swift */; };
+		B6461EA9F33DEE2822C4CC72 /* HapticsAndSound.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0F748107D79A5D5FDAF3DA1 /* HapticsAndSound.swift */; };
+		BB5DB4FCECBB5162AC1DED11 /* GameCenterManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FD97A283ADBA340D9E76F5A /* GameCenterManager.swift */; };
+		C6BB4C831D8BBC47E99F6759 /* GameKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = EB179BC5EF03438B36EC08B0 /* GameKit.framework */; };
+		D43365DD16D7CC65A62B5D75 /* LuminaSudokuApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 468692F4AE2BB2DEFE08980D /* LuminaSudokuApp.swift */; };
+		E0160281C30B5DE20788FC40 /* ProgressModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EF7762F098D6CFC6F1EE755 /* ProgressModels.swift */; };
+		E52F52F37E708942A6515CFA /* LuminaSudokuTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A160645F4BA9A19F3333833A /* LuminaSudokuTests.swift */; };
+		F8C072962E9D33A8A4276C0B /* GameScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C64F75A77F38B76B10AB010 /* GameScreen.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		5FF917D9B66CC6336742F948 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9DF313802B8A9A155CD92B86 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7317ACF6D4C3E329C5207BAE;
+			remoteInfo = LuminaSudoku;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		084633769EB317268C7028AC /* GameViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameViewModel.swift; sourceTree = "<group>"; };
+		14CB5848CDF09B7C51F4D97B /* HomeScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeScreen.swift; sourceTree = "<group>"; };
+		1C416A8A441858D83EDF0309 /* GameStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameStore.swift; sourceTree = "<group>"; };
+		25557247ED1C4537909D566B /* Difficulty.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Difficulty.swift; sourceTree = "<group>"; };
+		2C64F75A77F38B76B10AB010 /* GameScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameScreen.swift; sourceTree = "<group>"; };
+		2FD97A283ADBA340D9E76F5A /* GameCenterManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameCenterManager.swift; sourceTree = "<group>"; };
+		45F7409BC0BEA7F5674D469C /* LuminaSudoku.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = LuminaSudoku.entitlements; sourceTree = "<group>"; };
+		468692F4AE2BB2DEFE08980D /* LuminaSudokuApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LuminaSudokuApp.swift; sourceTree = "<group>"; };
+		4980E89A776BE9C13F007079 /* WinAndMetaScreens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WinAndMetaScreens.swift; sourceTree = "<group>"; };
+		53D4D94FF6E135DFD81C5FD4 /* KotlinXorWowRandom.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KotlinXorWowRandom.swift; sourceTree = "<group>"; };
+		6EF7762F098D6CFC6F1EE755 /* ProgressModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressModels.swift; sourceTree = "<group>"; };
+		A160645F4BA9A19F3333833A /* LuminaSudokuTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LuminaSudokuTests.swift; sourceTree = "<group>"; };
+		AE769B6F7BB14E6B7250ED2C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B149CFE113B3341711C7DD44 /* LuminaSudokuTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = LuminaSudokuTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C5A227FB37C2FE7B7550D46F /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		D199233A125D0805C1AF0546 /* GameComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameComponents.swift; sourceTree = "<group>"; };
+		DF09E5C02A2633709B119C23 /* LuminaSudoku.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = LuminaSudoku.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E0F748107D79A5D5FDAF3DA1 /* HapticsAndSound.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticsAndSound.swift; sourceTree = "<group>"; };
+		E152114DE3455C15D7591AC6 /* SudokuEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SudokuEngine.swift; sourceTree = "<group>"; };
+		E819FE439C2C4839EA62CA65 /* LuminaTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LuminaTheme.swift; sourceTree = "<group>"; };
+		EB179BC5EF03438B36EC08B0 /* GameKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = GameKit.framework; path = System/Library/Frameworks/GameKit.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E9141BC14668556F6DA961C3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C6BB4C831D8BBC47E99F6759 /* GameKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		178C7D34B75510FFE8485792 /* Support */ = {
+			isa = PBXGroup;
+			children = (
+				2FD97A283ADBA340D9E76F5A /* GameCenterManager.swift */,
+				E0F748107D79A5D5FDAF3DA1 /* HapticsAndSound.swift */,
+				E819FE439C2C4839EA62CA65 /* LuminaTheme.swift */,
+			);
+			path = Support;
+			sourceTree = "<group>";
+		};
+		30D8EA2E3AF5AFDC9CE35C43 = {
+			isa = PBXGroup;
+			children = (
+				BC3D076A9883863E405B379E /* LuminaSudoku */,
+				88EDEE6D480730A0E64A0977 /* LuminaSudokuTests */,
+				E15C939725F832E596AEFFA9 /* Frameworks */,
+				C5171B42D9E176CF805B0D0C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		354D66A5527132315CBADF15 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				D199233A125D0805C1AF0546 /* GameComponents.swift */,
+				2C64F75A77F38B76B10AB010 /* GameScreen.swift */,
+				14CB5848CDF09B7C51F4D97B /* HomeScreen.swift */,
+				4980E89A776BE9C13F007079 /* WinAndMetaScreens.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		485B0AE96BFE38A18D64D13A /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				1C416A8A441858D83EDF0309 /* GameStore.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		88EDEE6D480730A0E64A0977 /* LuminaSudokuTests */ = {
+			isa = PBXGroup;
+			children = (
+				A160645F4BA9A19F3333833A /* LuminaSudokuTests.swift */,
+			);
+			path = LuminaSudokuTests;
+			sourceTree = "<group>";
+		};
+		BC3D076A9883863E405B379E /* LuminaSudoku */ = {
+			isa = PBXGroup;
+			children = (
+				AE769B6F7BB14E6B7250ED2C /* Assets.xcassets */,
+				45F7409BC0BEA7F5674D469C /* LuminaSudoku.entitlements */,
+				468692F4AE2BB2DEFE08980D /* LuminaSudokuApp.swift */,
+				C5A227FB37C2FE7B7550D46F /* PrivacyInfo.xcprivacy */,
+				DDDD32F9C50A767F1A1D7440 /* Engine */,
+				D3B970ECEAE384F24D8C5B5E /* Models */,
+				485B0AE96BFE38A18D64D13A /* Persistence */,
+				178C7D34B75510FFE8485792 /* Support */,
+				C2CB6532C99F908F0E28B400 /* ViewModels */,
+				354D66A5527132315CBADF15 /* Views */,
+			);
+			path = LuminaSudoku;
+			sourceTree = "<group>";
+		};
+		C2CB6532C99F908F0E28B400 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				084633769EB317268C7028AC /* GameViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		C5171B42D9E176CF805B0D0C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DF09E5C02A2633709B119C23 /* LuminaSudoku.app */,
+				B149CFE113B3341711C7DD44 /* LuminaSudokuTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D3B970ECEAE384F24D8C5B5E /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				6EF7762F098D6CFC6F1EE755 /* ProgressModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		DDDD32F9C50A767F1A1D7440 /* Engine */ = {
+			isa = PBXGroup;
+			children = (
+				25557247ED1C4537909D566B /* Difficulty.swift */,
+				53D4D94FF6E135DFD81C5FD4 /* KotlinXorWowRandom.swift */,
+				E152114DE3455C15D7591AC6 /* SudokuEngine.swift */,
+			);
+			path = Engine;
+			sourceTree = "<group>";
+		};
+		E15C939725F832E596AEFFA9 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				EB179BC5EF03438B36EC08B0 /* GameKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		7317ACF6D4C3E329C5207BAE /* LuminaSudoku */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 42362419442E285E23A6C4C9 /* Build configuration list for PBXNativeTarget "LuminaSudoku" */;
+			buildPhases = (
+				C844DEEFE30E3A964A9F12B0 /* Sources */,
+				6B5C0582A2BEF69CF2FB1C6E /* Resources */,
+				E9141BC14668556F6DA961C3 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LuminaSudoku;
+			packageProductDependencies = (
+			);
+			productName = LuminaSudoku;
+			productReference = DF09E5C02A2633709B119C23 /* LuminaSudoku.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A7259B1A6FE9CEEE4BAE1B40 /* LuminaSudokuTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ADCE4AB3459B57C5DBB09C88 /* Build configuration list for PBXNativeTarget "LuminaSudokuTests" */;
+			buildPhases = (
+				EA75799FAF4D5469884DBF63 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D9C9D2F47ECF2ECE0F25DA06 /* PBXTargetDependency */,
+			);
+			name = LuminaSudokuTests;
+			packageProductDependencies = (
+			);
+			productName = LuminaSudokuTests;
+			productReference = B149CFE113B3341711C7DD44 /* LuminaSudokuTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9DF313802B8A9A155CD92B86 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					7317ACF6D4C3E329C5207BAE = {
+						ProvisioningStyle = Automatic;
+					};
+					A7259B1A6FE9CEEE4BAE1B40 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = E01F63709390EE770C89D9B3 /* Build configuration list for PBXProject "LuminaSudoku" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 30D8EA2E3AF5AFDC9CE35C43;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = C5171B42D9E176CF805B0D0C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7317ACF6D4C3E329C5207BAE /* LuminaSudoku */,
+				A7259B1A6FE9CEEE4BAE1B40 /* LuminaSudokuTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6B5C0582A2BEF69CF2FB1C6E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6481650D62F119584E620914 /* Assets.xcassets in Resources */,
+				52CF59847FC81FB96AEF9B5B /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C844DEEFE30E3A964A9F12B0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B623211F521CE77DDB8D3E62 /* Difficulty.swift in Sources */,
+				BB5DB4FCECBB5162AC1DED11 /* GameCenterManager.swift in Sources */,
+				B005A4AD924EC280DA27BF81 /* GameComponents.swift in Sources */,
+				F8C072962E9D33A8A4276C0B /* GameScreen.swift in Sources */,
+				A76B5E695CB0463832C165B6 /* GameStore.swift in Sources */,
+				8889FADE8219860FCA9F0BC5 /* GameViewModel.swift in Sources */,
+				B6461EA9F33DEE2822C4CC72 /* HapticsAndSound.swift in Sources */,
+				4ADCD60772EBE846F4157195 /* HomeScreen.swift in Sources */,
+				8406DA59210168314EB3D2A8 /* KotlinXorWowRandom.swift in Sources */,
+				D43365DD16D7CC65A62B5D75 /* LuminaSudokuApp.swift in Sources */,
+				313C53435EE181CA2B903CF4 /* LuminaTheme.swift in Sources */,
+				E0160281C30B5DE20788FC40 /* ProgressModels.swift in Sources */,
+				3F337578068DC56D037F0730 /* SudokuEngine.swift in Sources */,
+				ABF86D2E9273AC40641753E0 /* WinAndMetaScreens.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EA75799FAF4D5469884DBF63 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E52F52F37E708942A6515CFA /* LuminaSudokuTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D9C9D2F47ECF2ECE0F25DA06 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7317ACF6D4C3E329C5207BAE /* LuminaSudoku */;
+			targetProxy = 5FF917D9B66CC6336742F948 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		76979903367988C9003AF360 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.luminasudoku.app.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LuminaSudoku.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/LuminaSudoku";
+			};
+			name = Release;
+		};
+		A839FD2675B24241C2BE56AE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = LuminaSudoku/LuminaSudoku.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = LuminaSudoku/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.luminasudoku.app;
+				PRODUCT_NAME = LuminaSudoku;
+				SDKROOT = iphoneos;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		B51B7260F1BECE7EB9A3D78C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 30;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.6.1;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		DF0ADDC4D5EF85467793387F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.luminasudoku.app.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LuminaSudoku.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/LuminaSudoku";
+			};
+			name = Debug;
+		};
+		E25A693461C63D2D13730171 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 30;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.6.1;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		EE007220D07107C7357D5591 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = LuminaSudoku/LuminaSudoku.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = LuminaSudoku/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.luminasudoku.app;
+				PRODUCT_NAME = LuminaSudoku;
+				SDKROOT = iphoneos;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		42362419442E285E23A6C4C9 /* Build configuration list for PBXNativeTarget "LuminaSudoku" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EE007220D07107C7357D5591 /* Debug */,
+				A839FD2675B24241C2BE56AE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		ADCE4AB3459B57C5DBB09C88 /* Build configuration list for PBXNativeTarget "LuminaSudokuTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DF0ADDC4D5EF85467793387F /* Debug */,
+				76979903367988C9003AF360 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E01F63709390EE770C89D9B3 /* Build configuration list for PBXProject "LuminaSudoku" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B51B7260F1BECE7EB9A3D78C /* Debug */,
+				E25A693461C63D2D13730171 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 9DF313802B8A9A155CD92B86 /* Project object */;
+}
