@@ -94,6 +94,18 @@ Unter `app/src/main/res/drawable/`:
 
 Entwickelt mit Compose, Material 3 und Imagine.
 
+## iPhone / TestFlight
+
+Native SwiftUI-App unter `iosApp/` (Bundle-ID `com.luminasudoku.app`, Version 1.6.1 / Build 30).
+Android-Projekt und -Verhalten bleiben unverändert.
+
+```bash
+cd iosApp
+xcodebuild -scheme LuminaSudoku -destination 'platform=iOS Simulator,name=iPhone 18 Pro' build
+```
+
+Game Center: `iosApp/GAME_CENTER_SETUP.md`. CI: `.github/workflows/ios-build.yml`.
+
 ## Stand Dezember 2026 (Version 1.6.1 / versionCode 30)
 
 Play live: 1.6.0 (versionCode 29), Tag `v1.6.0`.
