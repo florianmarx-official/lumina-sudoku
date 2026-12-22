@@ -35,6 +35,8 @@ targets:
         SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: false
     entitlements:
       path: LuminaSudoku/LuminaSudoku.entitlements
+      properties:
+        com.apple.developer.game-center: true
     dependencies:
       - sdk: GameKit.framework
   LuminaSudokuTests:

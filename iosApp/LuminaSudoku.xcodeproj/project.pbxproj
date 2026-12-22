@@ -231,6 +231,11 @@
 				TargetAttributes = {
 					7317ACF6D4C3E329C5207BAE = {
 						ProvisioningStyle = Automatic;
+						SystemCapabilities = {
+							com.apple.GameCenter = {
+								enabled = 1;
+							};
+						};
 					};
 					A7259B1A6FE9CEEE4BAE1B40 = {
 						ProvisioningStyle = Automatic;
