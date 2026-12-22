@@ -12,7 +12,7 @@ on:
 jobs:
   testflight:
     name: Archive, export, and upload to TestFlight
-    runs-on: macos-26
+    runs-on: xcode-27
     timeout-minutes: 60
     permissions:
       contents: read
@@ -57,8 +57,34 @@ jobs:
       - name: Select Xcode
         run: |
           set -euo pipefail
-          sudo xcode-select -s /Applications/Xcode.app/Contents/Developer || true
+          shopt -s nullglob
+          XCODE_DEV=""
+          if [ -d /Applications/Xcode.app/Contents/Developer ]; then
+            XCODE_DEV="/Applications/Xcode.app/Contents/Developer"
+          else
+            for app in /Applications/Xcode_27*.app; do
+              if [ -d "${app}/Contents/Developer" ]; then
+                XCODE_DEV="${app}/Contents/Developer"
+                break
+              fi
+            done
+          fi
+          if [ -z "${XCODE_DEV}" ]; then
+            echo "Xcode 27 was not found under /Applications."
+            ls -d /Applications/Xcode*.app || true
+            exit 1
+          fi
+          echo "Selecting ${XCODE_DEV}"
+          sudo xcode-select -s "${XCODE_DEV}"
           xcodebuild -version
+          XCODE_VERSION="$(xcodebuild -version | awk 'NR==1 { print $2 }')"
+          case "${XCODE_VERSION}" in
+            27|27.*) ;;
+            *)
+              echo "Expected Xcode 27, got ${XCODE_VERSION}."
+              exit 1
+              ;;
+          esac
 
       - name: Install signing certificate and provisioning profile
         working-directory: .
