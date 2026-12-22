@@ -12,7 +12,7 @@ on:
 jobs:
   testflight:
     name: Archive, export, and upload to TestFlight
-    runs-on: macos-15
+    runs-on: macos-26
     timeout-minutes: 60
     permissions:
       contents: read
