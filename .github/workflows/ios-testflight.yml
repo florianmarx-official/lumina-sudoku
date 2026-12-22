@@ -26,11 +26,14 @@ jobs:
       APPLE_PROVISION_PROFILE_UUID: ${{ secrets.APPLE_PROVISION_PROFILE_UUID }}
       ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
       ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
-      KEYCHAIN_PATH: ${{ runner.temp }}/app-signing.keychain-db
       KEYCHAIN_PASSWORD: ${{ github.run_id }}-${{ github.run_attempt }}
       BUNDLE_ID: com.luminasudoku.app
 
     steps:
+      - name: Set keychain path
+        working-directory: .
+        run: echo "KEYCHAIN_PATH=${RUNNER_TEMP}/app-signing.keychain-db" >> "$GITHUB_ENV"
+
       - name: Checkout
         uses: actions/checkout@v4
 
